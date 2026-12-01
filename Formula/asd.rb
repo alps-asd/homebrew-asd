@@ -1,8 +1,8 @@
 class Asd < Formula
   desc "Generates state diagrams and documentation from ALPS profiles"
   homepage "https://alps-asd.github.io/"
-  url "https://github.com/alps-asd/app-state-diagram.git", tag: "v2.1.0"
-  version "2.1.0"
+  url "https://github.com/alps-asd/app-state-diagram.git", tag: "v2.2.2"
+  version "2.2.2"
   license "MIT"
 
   depends_on "node@20"
